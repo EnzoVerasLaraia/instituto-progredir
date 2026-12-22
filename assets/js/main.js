@@ -373,7 +373,25 @@
     $("[data-perfil-wa-txt]", dlg).textContent = `Agendar com ${curto}`;
     if (lenis) lenis.stop();
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+    rolPerfil.scrollTop = 0;
+    requestAnimationFrame(marcarMais);
   });
+  // sombra acima do botão enquanto ainda há itens para rolar
+  const rolPerfil = $("[data-perfil-rolagem]", dlg);
+  const polegar = $("[data-perfil-polegar]", dlg);
+  const marcarMais = () => {
+    const { scrollTop: y, clientHeight: h, scrollHeight: total } = rolPerfil;
+    const rola = total > h + 4;
+    dlg.classList.toggle("tem-rolagem", rola);
+    dlg.classList.toggle("tem-mais", rola && y + h < total - 4);
+    if (!rola) return;
+    const trilhoH = polegar.parentElement.clientHeight;
+    const pH = Math.max(28, trilhoH * (h / total));
+    polegar.style.height = `${pH}px`;
+    polegar.style.transform = `translateY(${(trilhoH - pH) * (y / (total - h))}px)`;
+  };
+  rolPerfil.addEventListener("scroll", marcarMais, { passive: true });
+  window.addEventListener("resize", () => dlg.open && marcarMais());
   const fecharPerfil = () => (dlg.close ? dlg.close() : dlg.removeAttribute("open"));
   $("[data-perfil-fechar]", dlg).addEventListener("click", fecharPerfil);
   dlg.addEventListener("click", (e) => { if (e.target === dlg) fecharPerfil(); });
@@ -387,87 +405,99 @@
   const fotos = $$("[data-visor]");
   if (visor && fotos.length) {
     const palco = $("[data-visor-palco]", visor);
+    const faixa = $("[data-visor-faixa]", visor);
     const conta = $("[data-visor-conta]", visor);
+    const barraV = $("[data-visor-barra]", visor);
     const legenda = $("[data-visor-legenda]", visor);
-    const prev = $("[data-visor-prev]", visor);
-    const next = $("[data-visor-next]", visor);
-    let atual = 0, origem = null;
+    const minis = $("[data-visor-minis]", visor);
+    const total = fotos.length;
+    const dados = fotos.map((a) => ({ src: a.getAttribute("href"), mini: $("img", a).getAttribute("src"), alt: $("img", a).alt, nome: $(".m__legenda", a).textContent }));
+    let atual = 0, origem = null, img = null;
 
-    const mostrar = (i, dir = 0) => {
-      atual = (i + fotos.length) % fotos.length;
-      const a = fotos[atual];
-      const img = new Image();
-      img.src = a.getAttribute("href");
-      img.alt = $("img", a).alt;
-      img.decoding = "async";
-      palco.replaceChildren(img);
-      conta.textContent = `${atual + 1} / ${fotos.length}`;
-      legenda.textContent = $(".m__legenda", a).textContent;
-      if (movimento) gsap.fromTo(img, { opacity: 0, x: dir * 48, scale: dir ? 1 : 0.96 }, { opacity: 1, x: 0, scale: 1, duration: 0.55, ease: "power3.out" });
-    };
-    const abrirVisor = (gatilhoEl) => {
-      origem = gatilhoEl;
-      if (lenis) lenis.stop();
-      if (typeof visor.showModal === "function") visor.showModal(); else visor.setAttribute("open", "");
-    };
+    minis.innerHTML = dados.map((d, i) => `<li><button type="button" aria-label="Foto ${i + 1}: ${esc(d.nome)}"><img src="${d.mini}" alt="" loading="lazy"></button></li>`).join("");
+    const botoesMini = $$("button", minis);
+    botoesMini.forEach((bt, i) => bt.addEventListener("click", () => mostrar(i, i > atual ? 1 : -1)));
+
+    const preCarregar = (i) => { const im = new Image(); im.src = dados[(i + total) % total].src; };
+
+    function mostrar(i, dir = 0) {
+      atual = (i + total) % total;
+      const d = dados[atual];
+      const novo = new Image();
+      novo.src = d.src; novo.alt = d.alt; novo.decoding = "async"; novo.draggable = false;
+      const velho = img;
+      faixa.appendChild(novo);
+      img = novo;
+      if (movimento && velho && dir) {
+        gsap.fromTo(novo, { xPercent: dir * 30, opacity: 0 }, { xPercent: 0, opacity: 1, duration: 0.55, ease: "power3.out", clearProps: "transform,opacity" });
+        gsap.to(velho, { xPercent: -dir * 30, opacity: 0, duration: 0.4, ease: "power2.in", onComplete: () => velho.remove() });
+      } else {
+        if (velho) velho.remove();
+        if (movimento) gsap.fromTo(novo, { scale: 0.94, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "power3.out", clearProps: "transform,opacity" });
+      }
+      conta.textContent = `${atual + 1} / ${total}`;
+      barraV.style.transform = `scaleX(${(atual + 1) / total})`;
+      legenda.textContent = d.nome;
+      botoesMini.forEach((bt, k) => bt.setAttribute("aria-current", String(k === atual)));
+      const bm = botoesMini[atual];
+      minis.scrollTo({ left: bm.offsetLeft - minis.clientWidth / 2 + bm.offsetWidth / 2, behavior: reduzido ? "auto" : "smooth" });
+      preCarregar(atual + 1); preCarregar(atual - 1);
+    }
+
     fotos.forEach((a, i) => a.addEventListener("click", (e) => {
       e.preventDefault();
-      visor.classList.remove("is-video");
-      visor.setAttribute("aria-label", "Fotos do espaço");
+      origem = a;
+      faixa.replaceChildren(); img = null;
+      if (lenis) lenis.stop();
+      if (typeof visor.showModal === "function") visor.showModal(); else visor.setAttribute("open", "");
       mostrar(i);
-      abrirVisor(a);
     }));
 
-    prev.addEventListener("click", () => mostrar(atual - 1, -1));
-    next.addEventListener("click", () => mostrar(atual + 1, 1));
+    $("[data-visor-prev]", visor).addEventListener("click", () => mostrar(atual - 1, -1));
+    $("[data-visor-next]", visor).addEventListener("click", () => mostrar(atual + 1, 1));
     visor.addEventListener("keydown", (e) => {
-      if (visor.classList.contains("is-video")) return;
       if (e.key === "ArrowRight") { e.preventDefault(); mostrar(atual + 1, 1); }
       if (e.key === "ArrowLeft") { e.preventDefault(); mostrar(atual - 1, -1); }
     });
-    // deslizar o dedo troca a foto
-    let x0 = null;
-    palco.addEventListener("pointerdown", (e) => { if (!visor.classList.contains("is-video")) x0 = e.clientX; });
-    palco.addEventListener("pointerup", (e) => {
-      if (x0 === null) return;
-      const dx = e.clientX - x0; x0 = null;
-      if (Math.abs(dx) > 40) dx < 0 ? mostrar(atual + 1, 1) : mostrar(atual - 1, -1);
+
+    // arrastar: a foto acompanha o dedo; passou de 60px (ou foi rápido), troca
+    let ini = null;
+    palco.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("button") || !img) return;
+      ini = { x: e.clientX, t: performance.now() };
+      palco.setPointerCapture(e.pointerId);
     });
-    palco.addEventListener("pointercancel", () => (x0 = null));
+    palco.addEventListener("pointermove", (e) => {
+      if (!ini || !img) return;
+      const dx = e.clientX - ini.x;
+      img.style.transform = `translateX(${dx}px)`;
+      img.style.opacity = String(1 - Math.min(Math.abs(dx) / 600, 0.5));
+    });
+    const soltar = (e) => {
+      if (!ini || !img) return;
+      const dx = e.clientX - ini.x, rapido = Math.abs(dx) / (performance.now() - ini.t) > 0.5;
+      ini = null;
+      if (Math.abs(dx) > 60 || (rapido && Math.abs(dx) > 20)) {
+        const el = img; el.style.transform = ""; el.style.opacity = "";
+        mostrar(atual + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+      } else {
+        const el = img;
+        if (movimento) el.style.transition = "transform .35s cubic-bezier(.22,.8,.24,1), opacity .35s";
+        el.style.transform = ""; el.style.opacity = "";
+        setTimeout(() => (el.style.transition = ""), 400);
+      }
+    };
+    palco.addEventListener("pointerup", soltar);
+    palco.addEventListener("pointercancel", soltar);
+
     const fecharVisor = () => (visor.close ? visor.close() : visor.removeAttribute("open"));
     $("[data-visor-fechar]", visor).addEventListener("click", fecharVisor);
     visor.addEventListener("close", () => {
-      palco.replaceChildren(); // para o vídeo
+      faixa.replaceChildren(); img = null;
       if (lenis) lenis.start();
       if (origem && document.contains(origem)) origem.focus();
     });
   }
-
-  // Vídeo de apresentação: a capa vira o embed oficial do Instagram no mesmo quadro
-  $$("[data-ig]").forEach((box) => {
-    const capa = $("[data-ig-play]", box);
-    capa.addEventListener("click", (e) => {
-      e.preventDefault();
-      const f = document.createElement("iframe");
-      f.src = `https://www.instagram.com/p/${box.dataset.ig}/embed/`;
-      f.title = "Vídeo de apresentação do Instituto Progredir no Instagram";
-      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-      f.setAttribute("scrolling", "no");
-      box.replaceChildren(f);
-      box.classList.add("is-tocando");
-      f.focus();
-    });
-  });
-  // o embed informa a própria altura; o quadro acompanha para não cortar nada
-  window.addEventListener("message", (e) => {
-    if (!/^https:\/\/www\.instagram\.com$/.test(e.origin)) return;
-    let d = e.data;
-    try { if (typeof d === "string") d = JSON.parse(d); } catch { return; }
-    const h = d && d.type === "MEASURE" && d.details && d.details.height;
-    if (!h) return;
-    $$("[data-ig] iframe").forEach((f) => { if (f.contentWindow === e.source) f.parentElement.style.height = `${Math.ceil(h)}px`; });
-    if (temGsap) ScrollTrigger.refresh();
-  });
 
   // Vídeo "Faça parte da equipe" (YouTube): capa local, player só no clique
   $$("[data-yt]").forEach((box) => {
@@ -665,7 +695,6 @@
     },
   });
 
-  gsap.from(".apresenta", { y: 60, opacity: 0, duration: 1.1, ease: "expo.out", scrollTrigger: { trigger: ".apresenta", start: "top 90%", once: true } });
 
   // Vídeo da equipe: sobe com leve parallax
   gsap.fromTo(".time__video", { yPercent: 12 }, { yPercent: -4, ease: "none", scrollTrigger: { trigger: ".time", start: "top bottom", end: "bottom top", scrub: true } });

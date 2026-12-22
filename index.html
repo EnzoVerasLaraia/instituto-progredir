@@ -319,7 +319,7 @@
       </div>
     </section>
 
-    <!-- 6 · ESPAÇO: grade compacta + vídeo de apresentação (Instagram) -->
+    <!-- 6 · ESPAÇO: grade compacta -->
     <section class="espaco" id="espaco" aria-labelledby="espaco-titulo">
       <div class="wrap espaco__grade">
         <div class="espaco__fotos">
@@ -346,17 +346,6 @@
           <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/sala-exames.webp" data-visor><img src="assets/img/espaco/g/sala-exames.webp" width="640" height="853" loading="lazy" alt="Sala de exames com maca, aparelho de ultrassom e armários brancos."><span class="m__legenda">Sala de exames</span></a></li>
           </ul>
         </div>
-
-        <figure class="apresenta">
-          <div class="apresenta__quadro" data-ig="DQVMBpADQHb">
-            <a class="apresenta__capa" href="https://www.instagram.com/p/DQVMBpADQHb/" target="_blank" rel="noopener" data-ig-play>
-              <img src="assets/img/espaco/g/balcao.webp" width="640" height="853" loading="lazy" alt="">
-              <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
-              <span class="apresenta__rotulo"><strong>Conheça o Instituto</strong><span>Assistir ao vídeo de apresentação</span></span>
-            </a>
-          </div>
-          <figcaption><svg aria-hidden="true"><use href="#i-insta"/></svg> Vídeo de apresentação · <a href="https://www.instagram.com/instituto.progredir/" target="_blank" rel="noopener">@instituto.progredir</a></figcaption>
-        </figure>
       </div>
     </section>
 
@@ -478,31 +467,43 @@
     <svg aria-hidden="true"><use href="#i-whats"/></svg> Agendar pelo WhatsApp
   </a>
 
-  <dialog class="perfil" data-perfil aria-labelledby="perfil-nome">
+  <dialog class="perfil" data-perfil aria-labelledby="perfil-nome" data-lenis-prevent>
     <button class="perfil__fechar" type="button" data-perfil-fechar aria-label="Fechar"><svg aria-hidden="true"><use href="#i-fechar"/></svg></button>
     <div class="perfil__in">
       <img class="perfil__foto" alt="" width="480" height="600" data-perfil-foto>
       <div class="perfil__texto">
-        <h3 id="perfil-nome" data-perfil-nome></h3>
-        <p class="perfil__cargo" data-perfil-cargo></p>
-        <p class="perfil__reg" data-perfil-reg></p>
-        <ul class="lista-traco" data-perfil-itens></ul>
-        <a class="btn btn--primario" data-perfil-wa href="#contato" target="_blank" rel="noopener">
-          <svg aria-hidden="true"><use href="#i-whats"/></svg> <span data-perfil-wa-txt>Agendar</span>
-        </a>
+        <div class="perfil__cabeca">
+          <h3 id="perfil-nome" data-perfil-nome></h3>
+          <p class="perfil__cargo" data-perfil-cargo></p>
+          <p class="perfil__reg" data-perfil-reg></p>
+        </div>
+        <div class="perfil__lista">
+          <div class="perfil__rolagem" data-perfil-rolagem tabindex="0" aria-label="Áreas de atuação">
+            <ul class="lista-traco" data-perfil-itens></ul>
+          </div>
+          <div class="perfil__trilho" aria-hidden="true"><span data-perfil-polegar></span></div>
+        </div>
+        <div class="perfil__acao">
+          <a class="btn btn--primario" data-perfil-wa href="#contato" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-whats"/></svg> <span data-perfil-wa-txt>Agendar</span>
+          </a>
+        </div>
       </div>
     </div>
   </dialog>
-  <dialog class="visor" data-visor-dlg aria-label="Fotos do espaço">
+  <dialog class="visor" data-visor-dlg aria-label="Fotos do espaço" data-lenis-prevent>
     <div class="visor__topo">
-      <p class="visor__conta" data-visor-conta></p>
+      <p class="visor__conta" aria-live="polite"><span data-visor-conta></span><span class="visor__barra" aria-hidden="true"><span data-visor-barra></span></span></p>
       <button class="visor__fechar" type="button" data-visor-fechar aria-label="Fechar"><svg aria-hidden="true"><use href="#i-fechar"/></svg></button>
     </div>
-    <div class="visor__palco" data-visor-palco></div>
+    <div class="visor__palco" data-visor-palco>
+      <div class="visor__faixa" data-visor-faixa></div>
+      <button class="visor__seta visor__seta--esq" type="button" data-visor-prev aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-esq"/></svg></button>
+      <button class="visor__seta visor__seta--dir" type="button" data-visor-next aria-label="Próxima foto"><svg aria-hidden="true"><use href="#i-dir"/></svg></button>
+    </div>
     <div class="visor__base">
-      <button class="seta seta--clara" type="button" data-visor-prev aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-esq"/></svg></button>
       <p class="visor__legenda" data-visor-legenda></p>
-      <button class="seta seta--clara" type="button" data-visor-next aria-label="Próxima foto"><svg aria-hidden="true"><use href="#i-dir"/></svg></button>
+      <ul class="visor__minis" data-visor-minis aria-label="Todas as fotos"></ul>
     </div>
   </dialog>
 </body>
