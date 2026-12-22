@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Instituto Progredir · Clínica geral e neurodesenvolvimento infantil em Brasília</title>
+  <meta name="description" content="Terapia ABA para crianças com autismo, neuropediatria, pediatria e clínica médica para toda a família no Jardim Botânico, Brasília. Mais de 50 convênios.">
+  <meta name="theme-color" content="#255788">
+  <meta property="og:title" content="Instituto Progredir · Cada passo conta">
+  <meta property="og:description" content="Neurodesenvolvimento infantil e clínica médica para toda a família, no Jardim Botânico, Brasília.">
+  <meta property="og:image" content="assets/img/fotos/hero-celebra-1200.webp">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="preload" href="assets/fonts/familjen-grotesk/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/fotos/hero-celebra-1200.webp" imagesrcset="assets/img/fotos/hero-celebra-640.webp 640w, assets/img/fotos/hero-celebra-1200.webp 1200w" imagesizes="(max-width: 860px) 70vw, 34vw">
+  <link rel="stylesheet" href="assets/fonts/familjen-grotesk/font.css">
+  <link rel="stylesheet" href="assets/fonts/figtree/font.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <!--
+    Fotos ilustrativas: Unsplash (Licença Unsplash, uso livre). Créditos no rodapé.
+    Fotos do espaço e da equipe: Instituto Progredir.
+    Ícones: Solar (Iconify, CC BY 4.0) e Simple Icons (CC0).
+    Fontes: Familjen Grotesk e Figtree (SIL OFL, ver assets/fonts).
+  -->
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-stethoscope" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M9 14.2354V17.0001C9 19.7615 11.2386 22.0001 14 22.0001H14.8824C16.7691 22.0001 18.3595 20.7311 18.8465 19.0001"/><path d="M5.42857 3H5.3369C5.02404 3 4.86761 3 4.73574 3.01166C3.28763 3.13972 2.13972 4.28763 2.01166 5.73574C2 5.86761 2 6.02404 2 6.3369V7.23529C2 11.1013 5.13401 14.2353 9 14.2353C12.7082 14.2353 15.7143 11.2292 15.7143 7.521V6.3369C15.7143 6.02404 15.7143 5.86761 15.7026 5.73574C15.5746 4.28763 14.4267 3.13972 12.9785 3.01166C12.8467 3 12.6902 3 12.3774 3H12.2857"/><circle cx="19" cy="16" r="3"/><path d="M12 2V4"/><path d="M6 2V4"/></g></symbol>
+    <symbol id="i-sorriso" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="12" cy="12" r="10" stroke-width="1.5"/><path stroke-width="1.5" d="M9 16C9.85038 16.6303 10.8846 17 12 17C13.1154 17 14.1496 16.6303 15 16"/><path d="M15.5 10.5C15.5 11.0523 15.2761 11.5 15 11.5C14.7239 11.5 14.5 11.0523 14.5 10.5C14.5 9.94772 14.7239 9.5 15 9.5C15.2761 9.5 15.5 9.94772 15.5 10.5Z"/><ellipse cx="9" cy="10.5" rx=".5" ry="1"/></g></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5.7 7.5H8.0858C7.0566 6.8672 6.5731 5.6277 6.9019 4.4652C7.2307 3.3026 8.2918 2.5 9.5 2.5C10.7082 2.5 11.7693 3.3026 12.0981 4.4652C12.4269 5.6277 11.9434 6.8672 10.9142 7.5H13.3C14.8085 7.5 15.5627 7.5 16.0314 7.9686C16.5 8.4373 16.5 9.1915 16.5 10.7L17.3858 12.2C18.518 11.5038 19.9885 11.7352 20.8522 12.7455C21.7159 13.7557 21.7159 15.2443 20.8522 16.2545C19.9885 17.2648 18.518 17.4962 17.3858 16.8L17.0927 18.3554L17.0927 18.3555C16.8133 19.8377 16.6736 20.5789 16.1182 21.0395C15.5627 21.5 14.8085 21.5 13.3 21.5H5.7C4.1915 21.5 3.4373 21.5 2.9686 21.0314C2.5 20.5627 2.5 19.8085 2.5 18.3L3.3858 16.8C4.518 17.4962 5.9885 17.2648 6.8522 16.2545C7.7159 15.2443 7.7159 13.7557 6.8522 12.7455C5.9885 11.7352 4.518 11.5038 3.3858 12.2L3.0927 10.6446C2.8133 9.1623 2.6736 8.4211 3.0554 7.9605C3.4373 7.5 4.1915 7.5 5.7 7.5Z"/></symbol>
+    <symbol id="i-conversa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M22 12C22 17.5228 17.5228 22 12 22C10.4003 22 8.88837 21.6244 7.54753 20.9565C7.19121 20.7791 6.78393 20.72 6.39939 20.8229L4.17335 21.4185C3.20701 21.677 2.32295 20.793 2.58151 19.8267L3.17712 17.6006C3.28001 17.2161 3.22094 16.8088 3.04346 16.4525C2.37562 15.1116 2 13.5997 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"/><path stroke-linejoin="round" d="M8 12H8.009M11.991 12H12M15.991 12H16"/></g></symbol>
+    <symbol id="i-tubo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M19 7.80374L18.1594 7.31987L9.74872 2.49415M9.74872 2.49415L2.65093 14.7455C1.31093 17.0584 2.10615 20.0159 4.42709 21.3513C6.74803 22.6867 9.7158 21.8942 11.0558 19.5813L12.5511 17.0003M9.74872 2.49415L8.91283 2M12.5511 17.0003L14.1886 14.1738L15.902 11.2163L18.1594 7.31987M15.902 11.2163L13.344 9.74451M14.1886 14.1738L9.98568 11.7556M12.5511 17.0003L9.93838 15.4971"/><path d="M22 14.9167C22 16.0673 21.1046 17 20 17C18.8954 17 18 16.0673 18 14.9167C18 14.1968 18.783 13.2359 19.3691 12.6175C19.7161 12.2514 20.2839 12.2514 20.6309 12.6175C21.217 13.2359 22 14.1968 22 14.9167Z"/></g></symbol>
+    <symbol id="i-gotas" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M10 17.8333C10 20.1345 8.20914 22 6 22C3.79086 22 2 20.1345 2 17.8333C2 16.3935 3.56593 14.4718 4.73823 13.2349C5.43222 12.5026 6.56778 12.5026 7.26177 13.2349C8.43407 14.4718 10 16.3935 10 17.8333Z"/><path d="M22 17.8333C22 20.1345 20.2091 22 18 22C15.7909 22 14 20.1345 14 17.8333C14 16.3935 15.5659 14.4718 16.7382 13.2349C17.4322 12.5026 18.5678 12.5026 19.2618 13.2349C20.4341 14.4718 22 16.3935 22 17.8333Z"/><path d="M16 7.83331C16 10.1345 14.2091 12 12 12C9.79086 12 8 10.1345 8 7.83331C8 6.39349 9.56593 4.47177 10.7382 3.23485C11.4322 2.50261 12.5678 2.50261 13.2618 3.23485C14.4341 4.47177 16 6.39349 16 7.83331Z"/></g></symbol>
+    <symbol id="i-mulher" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path stroke-linejoin="round" d="M11.9997 16V18.5M11.9997 18.5H9.5M11.9997 18.5H14.5M11.9997 18.5L12 22"/><path d="M19 9C19 12.866 15.866 16 12 16C8.13401 16 5 12.866 5 9C5 5.13401 8.13401 2 12 2C15.866 2 19 5.13401 19 9Z"/></g></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M21 11.9914C21 11.4234 21 10.8996 21 10.4167C21 7.21907 21 5.62028 20.6225 5.08241C20.245 4.54454 18.7417 4.02996 15.7351 3.00079L15.1623 2.80472C13.595 2.26824 12.8114 2 12 2C11.1886 2 10.405 2.26824 8.83772 2.80472L8.26491 3.00079C5.25832 4.02996 3.75503 4.54454 3.37752 5.08241C3 5.62028 3 7.21907 3 10.4167C3 10.8996 3 11.4234 3 11.9914C3 17.6294 7.23896 20.3655 9.89856 21.5273C10.62 21.8424 10.9807 22 12 22C13.0193 22 13.38 21.8424 14.1014 21.5273C16.761 20.3655 21 17.6294 21 11.9914Z"/><path stroke-linejoin="round" d="M9.5 12.4L10.9286 14L14.5 10"/></g></symbol>
+    <symbol id="i-globo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="10" r="7"/><path d="M4 16.5623C5.88838 18.6722 8.63263 20 11.687 20C17.3827 20 22 15.3827 22 9.68699C22 6.63263 20.6722 3.88838 18.5623 2"/><path d="M7.27441 4.8355C7.89871 5.52627 8.80985 6.84054 8.93082 8.23681C9.06209 9.75203 10.0265 10.9833 11.4997 10.9999C12.0659 11.0063 12.6385 10.5822 12.637 9.99503C12.6366 9.81347 12.6077 9.62783 12.5624 9.45704C12.4995 9.21949 12.494 8.9462 12.6247 8.66663C13.0821 7.68861 13.9818 7.4259 14.6946 6.89475C15.0108 6.65919 15.2992 6.41068 15.4264 6.21051C15.7298 5.73283 16.0333 4.84227 15.9967 4.25259"/><path d="M18.8194 11.5868C18.5711 12.3119 18.0284 13.2562 16.1455 13.2759C16.1455 13.2759 13.9497 13.2759 13.291 14.5172C12.8053 15.4325 13.0283 16.418 13.2382 16.8908"/><path d="M12 22V20"/><path d="M12 22H10"/><path d="M14 22H12"/></g></symbol>
+    <symbol id="i-busca" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="11.5" cy="11.5" r="9.5"/><path d="M18.2168 18.2178L21.9994 22.0004"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M13.4629 21.6744C12.5343 22.1085 11.4657 22.1085 10.5371 21.6744C6.55332 19.8124 4 14.6055 4 10.1433C4 5.64588 7.58172 2 12 2C16.4183 2 20 5.64588 20 10.1433C20 14.6055 17.4467 19.8124 13.4629 21.6744Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-carta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M10 20H14C17.7712 20 19.6569 20 20.8284 18.8284C22 17.6569 22 15.7712 22 12C22 8.22876 22 6.34315 20.8284 5.17157C19.6569 4 17.7712 4 14 4H10C6.22876 4 4.34315 4 3.17157 5.17157C2 6.34315 2 8.22876 2 12C2 15.7712 2 17.6569 3.17157 18.8284C4.34315 20 6.22876 20 10 20Z"/><path d="M6 8L8.1589 9.79908C9.99553 11.3296 10.9139 12.0949 12 12.0949C13.0861 12.0949 14.0045 11.3296 15.8411 9.79908L18 8"/></g></symbol>
+    <symbol id="i-dir" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></symbol>
+    <symbol id="i-esq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 12H4M10 18L4 12L10 6"/></symbol>
+    <symbol id="i-fechar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M14.5 9.50002L12 12M12 12L9.5 14.5M12 12L9.49998 9.5M12 12L14.5 14.5"/></g></symbol>
+    <symbol id="i-mais" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M15 12L12 12M12 12L9 12M12 12L12 9M12 12L12 15"/></g></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5L15 12L9 19"/></symbol>
+    <symbol id="i-coracao" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4.71476C7 6.19986 8.72593 7.76428 10.1497 8.80219C10.9489 9.38471 11.3484 9.67598 12 9.67598C12.6516 9.67598 13.0512 9.38472 13.8503 8.8022C15.2741 7.7643 17 6.19988 17 4.71475C17 2.03759 14.2499 1.03807 12 3.10615C9.75008 1.03807 7 2.03759 7 4.71476Z"/><path stroke-linecap="round" d="M12.7518 17.5326C13.4312 17.5968 14.0435 17.5829 14.5668 17.5292C14.6038 17.5254 14.6403 17.5214 14.6764 17.5172M14.6764 17.5172C14.6399 17.525 14.6033 17.5292 14.5668 17.5292M14.6764 17.5172C14.7962 17.5033 14.911 17.4874 15.0206 17.4699C15.932 17.3245 16.697 16.8375 17.3974 16.3084L19.2046 14.9433C19.8417 14.462 20.7873 14.4619 21.4245 14.943C21.9982 15.3762 22.1736 16.0894 21.8109 16.6707C21.388 17.3487 20.7921 18.216 20.2199 18.7459C19.6469 19.2766 18.7939 19.7504 18.0975 20.0865C17.326 20.4589 16.4738 20.6734 15.6069 20.8138C13.8488 21.0983 12.0166 21.0549 10.2763 20.6964C9.29253 20.4937 8.27079 20.3884 7.25993 20.3884H5M14.6764 17.5172C14.8222 17.486 14.9669 17.396 15.1028 17.2775C15.746 16.7161 15.7866 15.77 15.2285 15.1431C15.0991 14.9977 14.9475 14.8764 14.7791 14.7759C11.9817 13.1074 7.62942 14.3782 5 16.2429"/><rect width="3" height="8" x="2" y="14" rx="1.5"/></g></symbol>
+    <symbol id="i-musica" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M9 19C9 20.6569 7.65685 22 6 22C4.34315 22 3 20.6569 3 19C3 17.3431 4.34315 16 6 16C7.65685 16 9 17.3431 9 19Z"/><path d="M21 17C21 18.6569 19.6569 20 18 20C16.3431 20 15 18.6569 15 17C15 15.3431 16.3431 14 18 14C19.6569 14 21 15.3431 21 17Z"/><path d="M9 19V8"/><path d="M21 17V6"/><path d="M11.7351 5.08836L15.7351 3.75503C18.1376 2.95419 19.3388 2.55378 20.1694 3.15242C21 3.75107 21 5.0173 21 7.54976V8.00006L9 12.0001V8.88309C9 7.49165 9 6.79593 9.37752 6.27215C9.75503 5.74838 10.4151 5.52837 11.7351 5.08836Z"/></g></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884c2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M21.409 9.353a2.998 2.998 0 0 1 0 5.294L8.597 21.614C6.534 22.736 4 21.276 4 18.968V5.033c0-2.31 2.534-3.769 4.597-2.648z"/></symbol>
+    <symbol id="i-ampliar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 2h8m0 0v8m0-8l-9 9M10 22H2m0 0v-8m0 8l9-9"/></symbol>
+  </svg>
+
+  <header class="topo" data-topo>
+    <div class="topo__in">
+      <a class="marca" href="#inicio" aria-label="Instituto Progredir, início">
+        <img src="assets/img/marca-256.png" alt="" width="40" height="45">
+        <span class="marca__nome">Instituto<br>Progredir</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal" data-menu>
+        <ul>
+          <li><a href="#tea">TEA e ABA</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#equipe">Equipe</a></li>
+          <li><a href="#convenios">Convênios</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primario nav__cta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta." href="#contato">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg> Agendar consulta
+        </a>
+      </nav>
+      <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" data-menu-btn>
+        <span class="menu-btn__linhas" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 1 · ABERTURA -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <svg class="hero__fita" viewBox="0 0 400 220" aria-hidden="true" focusable="false">
+        <path class="fita fita--menta" d="M200 110C150 30 40 20 40 110s110 80 160 0 160-80 160 0-110 90-160 0Z"/>
+        <path class="fita fita--ceu" d="M200 110C150 30 40 20 40 110s110 80 160 0 160-80 160 0-110 90-160 0Z"/>
+      </svg>
+
+      <div class="hero__in">
+        <div class="hero__texto">
+          <h1 id="hero-titulo" class="hero__titulo" data-split>Cada passo conta.</h1>
+          <p class="hero__lead" data-hero-item>Neurodesenvolvimento infantil e clínica médica para toda a família, no Jardim Botânico, em Brasília.</p>
+          <div class="hero__acoes" data-hero-item>
+            <a class="btn btn--primario btn--grande" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta." href="#contato">
+              <svg aria-hidden="true"><use href="#i-whats"/></svg> Agendar pelo WhatsApp
+            </a>
+            <a class="link-seta" href="#caminhos">Ver atendimentos <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero__cena" data-cena>
+          <figure class="camada camada--principal" data-prof="0.35">
+            <img src="assets/img/fotos/hero-celebra-1200.webp" srcset="assets/img/fotos/hero-celebra-640.webp 640w, assets/img/fotos/hero-celebra-1200.webp 1200w" sizes="(max-width: 860px) 70vw, 34vw"
+                 width="1200" height="1500" fetchpriority="high" alt="Menina sorri de olhos fechados com os dois braços erguidos, comemorando.">
+          </figure>
+          <figure class="camada camada--a" data-prof="1.1">
+            <img src="assets/img/fotos/cubo-640.webp" width="640" height="640" alt="Criança empilha blocos coloridos com letras.">
+          </figure>
+          <figure class="camada camada--b" data-prof="-0.9">
+            <img src="assets/img/fotos/brinquedo-formas-640.webp" width="640" height="640" alt="Brinquedo de madeira de encaixar formas coloridas.">
+          </figure>
+          <p class="selo selo--1" data-prof="1.6"><svg aria-hidden="true"><use href="#i-puzzle"/></svg> Terapia ABA</p>
+          <p class="selo selo--2" data-prof="-1.3"><svg aria-hidden="true"><use href="#i-escudo"/></svg> Mais de 50 convênios</p>
+          <p class="selo selo--3" data-prof="0.9"><svg aria-hidden="true"><use href="#i-globo"/></svg> <span lang="pt">PT</span> · <span lang="en">EN</span> · <span lang="es">ES</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de áreas -->
+    <div class="faixa" data-faixa>
+      <p class="sr">Áreas: terapia ABA, Modelo Denver, fonoaudiologia, terapia ocupacional, integração sensorial, psicologia, nutrição, musicoterapia, pediatria, neuropediatria, endocrinologia, saúde mental, pele, saúde da mulher e do idoso.</p>
+      <div class="faixa__trilho" aria-hidden="true" data-faixa-trilho>
+        <span>Terapia ABA</span><span>Modelo Denver</span><span>Fonoaudiologia</span><span>Terapia ocupacional</span><span>Integração sensorial</span><span>Psicologia</span><span>Nutrição</span><span>Musicoterapia</span><span>Pediatria</span><span>Neuropediatria</span><span>Endocrinologia</span><span>Saúde mental</span><span>Pele</span><span>Saúde da mulher</span>
+      </div>
+    </div>
+
+    <!-- 2 · POR ONDE COMEÇAR -->
+    <section class="caminhos" id="caminhos" aria-labelledby="caminhos-titulo">
+      <div class="wrap">
+        <div class="caminhos__topo">
+          <h2 id="caminhos-titulo" class="titulo-secao" data-split>Para quem é a consulta?</h2>
+          <div class="abas" role="tablist" aria-label="Escolha o tipo de atendimento" data-abas>
+            <button class="aba" role="tab" id="aba-crianca" aria-controls="painel-crianca" aria-selected="true" type="button">Para uma criança</button>
+            <button class="aba" role="tab" id="aba-adulto" aria-controls="painel-adulto" aria-selected="false" tabindex="-1" type="button">Para um adulto</button>
+            <span class="abas__fundo" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="paineis">
+          <div class="painel-caminho" role="tabpanel" id="painel-crianca" aria-labelledby="aba-crianca" data-painel>
+            <figure class="painel-caminho__foto">
+              <img src="assets/img/fotos/terapia-mesa-1200.webp" srcset="assets/img/fotos/terapia-mesa-640.webp 640w, assets/img/fotos/terapia-mesa-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 46vw"
+                   width="1200" height="1500" loading="lazy" alt="Terapeuta brinca com uma criança sobre um tatame cheio de brinquedos.">
+            </figure>
+            <div class="painel-caminho__texto">
+              <h3>Desenvolvimento infantil</h3>
+              <p>Avaliação e terapia com a mesma equipe, do primeiro sinal até a rotina em casa.</p>
+              <ul class="etiquetas">
+                <li><a href="#tea">Suspeita de autismo</a></li>
+                <li><a href="#tea">Terapia ABA</a></li>
+                <li><a href="#equipe" data-filtro-link="fala">Atraso na fala</a></li>
+                <li><a href="#equipe" data-filtro-link="aprendizagem">TDAH e aprendizagem</a></li>
+                <li><a href="#equipe" data-filtro-link="sensorial">Integração sensorial</a></li>
+                <li><a href="#equipe" data-filtro-link="alimentacao">Seletividade alimentar</a></li>
+                <li><a href="#especialidades" data-abrir-area="pediatria">Pediatria</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="painel-caminho" role="tabpanel" id="painel-adulto" aria-labelledby="aba-adulto" data-painel>
+            <figure class="painel-caminho__foto">
+              <img src="assets/img/fotos/consulta-mulher-1200.webp" srcset="assets/img/fotos/consulta-mulher-640.webp 640w, assets/img/fotos/consulta-mulher-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 46vw"
+                   width="1200" height="1500" loading="lazy" alt="Médica conversa sorrindo com uma paciente no consultório.">
+            </figure>
+            <div class="painel-caminho__texto">
+              <h3>Você e sua família</h3>
+              <p>Consultas de rotina e acompanhamento de doenças crônicas, para todas as idades.</p>
+              <ul class="etiquetas">
+                <li><a href="#especialidades" data-abrir-area="clinica">Clínica geral</a></li>
+                <li><a href="#especialidades" data-abrir-area="mental">Ansiedade e humor</a></li>
+                <li><a href="#especialidades" data-abrir-area="endocrino">Tireoide e diabetes</a></li>
+                <li><a href="#especialidades" data-abrir-area="pele">Pele e cabelo</a></li>
+                <li><a href="#especialidades" data-abrir-area="mulher">Saúde da mulher</a></li>
+                <li><a href="#especialidades" data-abrir-area="mulher">Saúde do idoso</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · TEA E ABA (história horizontal) -->
+    <section class="aba-sec" id="tea" aria-labelledby="tea-titulo" data-historia>
+      <div class="wrap aba-sec__cabeca">
+        <h2 id="tea-titulo" class="titulo-grande" data-split>Terapia ABA para crianças com autismo</h2>
+        <p>Abordagem com base científica, planejada para cada criança e no ritmo dela.</p>
+      </div>
+
+      <div class="deslize" data-deslize>
+        <div class="historia__trilho" data-deslize-trilho data-historia-trilho tabindex="0" aria-label="Terapia ABA, em painéis. Use as setas ou arraste.">
+          <article class="hpainel hpainel--foto">
+            <img src="assets/img/fotos/terapia-brincar-1200.webp" srcset="assets/img/fotos/terapia-brincar-640.webp 640w, assets/img/fotos/terapia-brincar-1200.webp 1200w" sizes="(max-width: 860px) 78vw, 30vw"
+                 width="1200" height="1500" loading="lazy" alt="Terapeuta e criança brincam juntos numa sala com brinquedos.">
+            <p class="hpainel__legenda">Brincar é a forma de aprender.</p>
+          </article>
+          <article class="hpainel hpainel--texto">
+            <h3>Para quem é</h3>
+            <ul class="lista-traco">
+              <li>Crianças com diagnóstico de autismo</li>
+              <li>Famílias que buscam mais fala, socialização e autonomia</li>
+              <li>Bebês que podem se beneficiar de estimulação precoce</li>
+            </ul>
+          </article>
+          <article class="hpainel hpainel--palavras">
+            <h3>O que trabalhamos</h3>
+            <ul class="palavras">
+              <li>Fala</li><li>Interação</li><li>Rotina</li><li>Autonomia</li>
+            </ul>
+          </article>
+          <article class="hpainel hpainel--foto hpainel--foto-b">
+            <img src="assets/img/fotos/bolinhas-1200.webp" srcset="assets/img/fotos/bolinhas-640.webp 640w, assets/img/fotos/bolinhas-1200.webp 1200w" sizes="(max-width: 860px) 78vw, 30vw"
+                 width="1200" height="1500" loading="lazy" alt="Bebê sorri sentada numa piscina de bolinhas.">
+            <p class="hpainel__legenda">Também usamos o Modelo Denver e estimulação precoce desde o primeiro ano.</p>
+          </article>
+          <article class="hpainel hpainel--passos">
+            <h3>Como começar</h3>
+            <ol class="passos">
+              <li><strong>Fale com a recepção</strong> pelo WhatsApp</li>
+              <li><strong>Consulta de avaliação</strong> com a neuropediatria</li>
+              <li><strong>Plano individual</strong> com objetivos para a criança</li>
+              <li><strong>Terapia e orientação</strong> aos pais</li>
+            </ol>
+            <a class="btn btn--claro" data-wa="Olá! Vim pelo site e gostaria de saber mais sobre a terapia ABA." href="#contato">
+              <svg aria-hidden="true"><use href="#i-whats"/></svg> Perguntar sobre a ABA
+            </a>
+          </article>
+        </div>
+        <div class="deslize__rodape wrap">
+          <div class="deslize__barra" aria-hidden="true"><span data-deslize-barra></span></div>
+          <p class="deslize__dica" data-deslize-dica aria-hidden="true"><svg><use href="#i-dir"/></svg> Arraste para o lado</p>
+          <div class="deslize__setas">
+            <button class="seta" type="button" data-deslize-prev aria-label="Painel anterior"><svg aria-hidden="true"><use href="#i-esq"/></svg></button>
+            <button class="seta" type="button" data-deslize-next aria-label="Próximo painel"><svg aria-hidden="true"><use href="#i-dir"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · NÚMEROS -->
+    <section class="numeros" aria-label="O Instituto em números">
+      <ul class="wrap numeros__lista">
+        <li><strong data-conta="12">12</strong><span>médicos</span></li>
+        <li><strong data-conta="19">19</strong><span>terapeutas</span></li>
+        <li><strong data-conta="53">53</strong><span>convênios</span></li>
+        <li><strong data-conta="3">3</strong><span>idiomas</span></li>
+      </ul>
+    </section>
+
+    <!-- 5 · ESPECIALIDADES -->
+    <section class="espec" id="especialidades" aria-labelledby="espec-titulo">
+      <div class="wrap espec__grade">
+        <div class="espec__cabeca">
+          <h2 id="espec-titulo" class="titulo-secao" data-split>Consultas para todas as idades</h2>
+          <p>Toque numa área para ver o que é atendido e quem atende.</p>
+        </div>
+        <div class="acordeao" data-acordeao>
+          <details class="area" data-area="clinica">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-stethoscope"/></svg><span class="area__nome">Clínica geral e família</span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Prevenção, doenças agudas e crônicas, hipertensão, diabetes, exames e encaminhamentos.</p>
+              <p class="area__quem">Dr. Eduardo Camargo Faria · Dra. Evelyn de Almeida Guimarães · Dr. Gustavo Fontes Magalhães</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta de clínica geral." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+          <details class="area" data-area="pediatria">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-sorriso"/></svg><span class="area__nome">Pediatria</span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Rotina, crescimento, febre, infecções e orientação aos pais, do bebê ao adolescente.</p>
+              <p class="area__quem">Dra. Suamy Brelaz Goulart · Dr. Marcos Vinicius Barbosa Costa</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta pediátrica." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+          <details class="area" data-area="neuro">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-puzzle"/></svg><span class="area__nome">Neurodesenvolvimento</span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Investigação de autismo (TEA) e TDAH, aprendizagem, atenção e comportamento.</p>
+              <p class="area__quem">Dr. Wilson Tomaz da Silva Júnior · Dra. Suamy Brelaz Goulart</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação de neurodesenvolvimento." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+          <details class="area" data-area="mental">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-conversa"/></svg><span class="area__nome">Saúde mental <small>16+</small></span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Ansiedade, depressão, TDAH, transtorno bipolar, TOC, sono e estresse.</p>
+              <p class="area__quem">Dr. Wallysson Correia Aniceto · Dr. Amado Dione Martins da Conceição</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta de saúde mental." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+          <details class="area" data-area="endocrino">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-tubo"/></svg><span class="area__nome">Endocrinologia</span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Tireoide, diabetes, colesterol, obesidade, osteoporose e menopausa.</p>
+              <p class="area__quem">Dra. Thais Pedreti dos Santos Choas · Dr. Gustavo Fontes Magalhães</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta de endocrinologia." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+          <details class="area" data-area="pele">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-gotas"/></svg><span class="area__nome">Pele, cabelo e unhas</span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Acne, manchas e melasma, pintas com dermatoscopia, dermatites e alergias.</p>
+              <p class="area__quem">Dra. Ana Carolina Ribeiro Costa · Dra. Maria Carolina Trancoso Souza</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta para pele." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+          <details class="area" data-area="mulher">
+            <summary><svg class="area__ic" aria-hidden="true"><use href="#i-mulher"/></svg><span class="area__nome">Saúde da mulher e do idoso</span><svg class="area__mais" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <div class="area__corpo"><div>
+              <p>Medicina de família com atenção às fases da vida da mulher e ao cuidado de pessoas idosas.</p>
+              <p class="area__quem">Dra. Evelyn de Almeida Guimarães</p>
+              <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta de saúde da mulher ou do idoso." href="#contato">Agendar <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+            </div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · ESPAÇO: grade compacta + vídeo de apresentação (Instagram) -->
+    <section class="espaco" id="espaco" aria-labelledby="espaco-titulo">
+      <div class="wrap espaco__grade">
+        <div class="espaco__fotos">
+          <div class="espaco__cabeca">
+            <h2 id="espaco-titulo" class="titulo-secao" data-split>Salas feitas para brincar e aprender</h2>
+            <p class="espaco__dica"><svg aria-hidden="true"><use href="#i-ampliar"/></svg> 16 fotos. Toque numa foto para ampliar.</p>
+          </div>
+          <ul class="mosaico" data-mosaico>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/sala-sensorial.webp" data-visor><img src="assets/img/espaco/g/sala-sensorial.webp" width="640" height="853" loading="lazy" alt="Sala com balanços, redes coloridas e tatame azul e verde."><span class="m__legenda">Integração sensorial</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/sala-bolinhas.webp" data-visor><img src="assets/img/espaco/g/sala-bolinhas.webp" width="640" height="853" loading="lazy" alt="Sala com piscina de bolinhas, bola de pilates e tapete de EVA colorido."><span class="m__legenda">Piscina de bolinhas</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/sala-floresta.webp" data-visor><img src="assets/img/espaco/g/sala-floresta.webp" width="640" height="853" loading="lazy" alt="Sala com parede ilustrada com animais, mesa pequena, puff e tapete de EVA colorido."><span class="m__legenda">Sala da floresta</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/sala-violoes.webp" data-visor><img src="assets/img/espaco/g/sala-violoes.webp" width="640" height="853" loading="lazy" alt="Sala com dois violões na parede e almofadas sobre um tapete."><span class="m__legenda">Sala com violões</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/sala-sensorial-2.webp" data-visor><img src="assets/img/espaco/g/sala-sensorial-2.webp" width="640" height="853" loading="lazy" alt="Cantinho com colchonete verde, rede rosa e parede de escalada."><span class="m__legenda">Cantinho de escalada</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/sala-infantil.webp" data-visor><img src="assets/img/espaco/g/sala-infantil.webp" width="640" height="853" loading="lazy" alt="Sala infantil com parede ilustrada com peixes, mesa pequena e tapete de EVA."><span class="m__legenda">Sala do fundo do mar</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/recepcao.webp" data-visor><img src="assets/img/espaco/g/recepcao.webp" width="640" height="853" loading="lazy" alt="Recepção com balcão claro, logo do Instituto, poltronas e painéis de madeira."><span class="m__legenda">Recepção</span></a></li>
+          <li class="m"><a class="m__foto" href="assets/img/espaco/espera.webp" data-visor><img src="assets/img/espaco/g/espera.webp" width="640" height="853" loading="lazy" alt="Sala de espera com cadeiras brancas e mesinha com revistas."><span class="m__legenda">Sala de espera</span></a></li>
+          <li class="m m--ultima"><a class="m__foto" href="assets/img/espaco/consultorio.webp" data-visor><img src="assets/img/espaco/g/consultorio.webp" width="640" height="853" loading="lazy" alt="Consultório com mesa, poltronas e luminária pendente."><span class="m__legenda">Consultório</span><span class="m__mais" aria-hidden="true">+7</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/fachada.webp" data-visor><img src="assets/img/espaco/g/fachada.webp" width="640" height="853" loading="lazy" alt="Porta de vidro com o nome do Instituto Progredir e a recepção ao fundo."><span class="m__legenda">Entrada</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/sala-mesa.webp" data-visor><img src="assets/img/espaco/g/sala-mesa.webp" width="640" height="853" loading="lazy" alt="Sala com mesa branca, cadeira, estante com brinquedos e tapete colorido."><span class="m__legenda">Atividades de mesa</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/corredor.webp" data-visor><img src="assets/img/espaco/g/corredor.webp" width="640" height="853" loading="lazy" alt="Corredor com painel de madeira, nome do Instituto e cabideiro com fantasias."><span class="m__legenda">Corredor das salas</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/sala-espelho.webp" data-visor><img src="assets/img/espaco/g/sala-espelho.webp" width="640" height="853" loading="lazy" alt="Sala clara com espelho redondo, cômoda branca e tapete felpudo."><span class="m__legenda">Sala de atendimento</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/porta.webp" data-visor><img src="assets/img/espaco/g/porta.webp" width="640" height="853" loading="lazy" alt="Hall com o nome Instituto Progredir em letras de madeira na parede."><span class="m__legenda">Hall</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/consultorio-2.webp" data-visor><img src="assets/img/espaco/g/consultorio-2.webp" width="640" height="853" loading="lazy" alt="Consultório com janela ampla, mesa de trabalho e maca."><span class="m__legenda">Consultório com janela</span></a></li>
+          <li class="m m--extra"><a class="m__foto" href="assets/img/espaco/sala-exames.webp" data-visor><img src="assets/img/espaco/g/sala-exames.webp" width="640" height="853" loading="lazy" alt="Sala de exames com maca, aparelho de ultrassom e armários brancos."><span class="m__legenda">Sala de exames</span></a></li>
+          </ul>
+        </div>
+
+        <figure class="apresenta">
+          <div class="apresenta__quadro" data-ig="DQVMBpADQHb">
+            <a class="apresenta__capa" href="https://www.instagram.com/p/DQVMBpADQHb/" target="_blank" rel="noopener" data-ig-play>
+              <img src="assets/img/espaco/g/balcao.webp" width="640" height="853" loading="lazy" alt="">
+              <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+              <span class="apresenta__rotulo"><strong>Conheça o Instituto</strong><span>Assistir ao vídeo de apresentação</span></span>
+            </a>
+          </div>
+          <figcaption><svg aria-hidden="true"><use href="#i-insta"/></svg> Vídeo de apresentação · <a href="https://www.instagram.com/instituto.progredir/" target="_blank" rel="noopener">@instituto.progredir</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 7 · EQUIPE -->
+    <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
+      <div class="wrap">
+        <div class="equipe__cabeca">
+          <h2 id="equipe-titulo" class="titulo-secao" data-split>Quem vai atender vocês</h2>
+          <p>Filtre pelo que você procura.</p>
+        </div>
+        <div class="filtros-caixa" data-deslize>
+          <div class="filtros" role="group" aria-label="Filtrar equipe" data-filtros data-deslize-trilho></div>
+          <button class="filtros__mais" type="button" data-deslize-next aria-label="Ver mais filtros"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        </div>
+        <p class="equipe__status" role="status" aria-live="polite" data-equipe-status></p>
+      </div>
+      <div data-equipe></div>
+      <noscript><p class="wrap">Ative o JavaScript para ver a equipe ou fale com a recepção pelo WhatsApp.</p></noscript>
+    </section>
+
+    <!-- 8 · CONVÊNIOS -->
+    <section class="conv" id="convenios" aria-labelledby="conv-titulo">
+      <div class="conv__faixas" aria-hidden="true" data-conv-faixas></div>
+      <div class="wrap conv__in">
+        <h2 id="conv-titulo" class="titulo-secao" data-split>Seu plano é aceito?</h2>
+        <label class="busca">
+          <span class="sr">Buscar convênio</span>
+          <svg aria-hidden="true"><use href="#i-busca"/></svg>
+          <input type="search" placeholder="Digite o nome do plano" autocomplete="off" data-conv-busca>
+        </label>
+        <p class="conv__status" role="status" aria-live="polite" data-conv-status></p>
+        <ul class="conv__resultados" data-conv-resultados></ul>
+        <div class="conv__acoes">
+          <button class="link-seta" type="button" aria-expanded="false" aria-controls="conv-lista" data-conv-todos>Ver os 53 convênios <svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+          <a class="link-seta" data-wa="Olá! Vim pelo site e gostaria de confirmar se meu convênio é aceito." href="#contato">Confirmar pelo WhatsApp <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+        </div>
+        <ul class="conv__lista" id="conv-lista" hidden data-conv-lista></ul>
+        <p class="conv__nota">A cobertura pode variar por especialidade ou terapia.</p>
+      </div>
+    </section>
+
+    <!-- 9 · SOBRE -->
+    <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="wrap sobre__grade">
+        <figure class="sobre__foto">
+          <img src="assets/img/espaco/entrada.webp" width="960" height="1280" loading="lazy" alt="Entrada do Instituto Progredir com o nome em letras de madeira na parede." data-parallax>
+        </figure>
+        <div class="sobre__texto">
+          <h2 id="sobre-titulo" class="titulo-secao" data-split>Uma família da medicina e da ciência</h2>
+          <p class="lead">Nascemos para unir, no mesmo lugar, o cuidado do desenvolvimento infantil e a clínica médica para a família inteira.</p>
+          <p>Atendimento individual, acolhedor e baseado em evidências científicas. Em português, inglês e espanhol.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · CONTATO -->
+    <section class="contato" id="contato" aria-labelledby="contato-titulo">
+      <div class="wrap contato__grade">
+        <div class="contato__info">
+          <h2 id="contato-titulo" class="contato__titulo" data-split>Dê o primeiro passo.</h2>
+          <a class="btn btn--claro btn--grande" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta." href="tel:+556199993296">
+            <svg aria-hidden="true"><use href="#i-whats"/></svg> (61) 9999-3296
+          </a>
+          <ul class="contato__lista">
+            <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Av. das Paineiras, EQ 03/05, Bloco B, Sala 105, Jardim Botânico, Brasília-DF · <em>acima da Smart Fit</em></span></li>
+            <li><svg aria-hidden="true"><use href="#i-insta"/></svg><a href="https://www.instagram.com/instituto.progredir/" target="_blank" rel="noopener">@instituto.progredir</a></li>
+            <li><svg aria-hidden="true"><use href="#i-carta"/></svg><a href="mailto:institutoprogredir.abadenver@gmail.com">institutoprogredir.abadenver@gmail.com</a></li>
+          </ul>
+        </div>
+        <div class="contato__mapa">
+          <iframe title="Mapa com a localização do Instituto Progredir no Jardim Botânico, Brasília" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Instituto+Progredir,+Jardim+Bot%C3%A2nico,+Bras%C3%ADlia&amp;output=embed"></iframe>
+          <a class="link-seta" href="https://www.google.com/maps/search/?api=1&amp;query=Instituto%20Progredir%20Bras%C3%ADlia%2C%20Jardim%20Bot%C3%A2nico" target="_blank" rel="noopener">Abrir no Google Maps <svg aria-hidden="true"><use href="#i-dir"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <!-- 11 · FAÇA PARTE DA EQUIPE (vídeo do YouTube) -->
+    <section class="time" id="trabalhe" aria-labelledby="trabalhe-titulo">
+      <div class="wrap time__grade">
+        <div class="time__texto">
+          <h2 id="trabalhe-titulo" class="titulo-secao" data-split>Faça parte da equipe</h2>
+          <p class="lead">Procuramos profissionais com experiência em ABA nestas áreas:</p>
+          <ul class="time__areas">
+            <li>Terapia ocupacional</li>
+            <li>Fonoaudiologia</li>
+            <li>Fisioterapia</li>
+            <li>Nutrição</li>
+          </ul>
+          <a class="btn btn--primario btn--grande" href="mailto:institutoprogredir.abadenver@gmail.com?subject=Curr%C3%ADculo%20-%20Trabalhe%20conosco"><svg aria-hidden="true"><use href="#i-carta"/></svg> Enviar currículo</a>
+          <p class="time__email">Ou escreva para <a href="mailto:institutoprogredir.abadenver@gmail.com?subject=Curr%C3%ADculo%20-%20Trabalhe%20conosco">institutoprogredir.abadenver@gmail.com</a></p>
+        </div>
+        <div class="time__video" data-yt="zWiSIWgvHJY">
+          <a class="time__capa" href="https://www.youtube.com/shorts/zWiSIWgvHJY" target="_blank" rel="noopener" data-yt-play>
+            <img src="assets/img/video-equipe.webp" width="720" height="1280" loading="lazy" alt="">
+            <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+            <span class="time__rotulo"><strong>Venha fazer parte da nossa equipe</strong><span>Assistir ao vídeo</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape__grade">
+      <div class="rodape__marca">
+        <img src="assets/img/marca-branca.png" alt="" width="40" height="45" loading="lazy">
+        <p><strong>Instituto Progredir</strong><br>Clínica geral e neurodesenvolvimento infantil</p>
+      </div>
+      <p class="rodape__rt">Responsável técnico: Dr. Wilson Tomaz da Silva Júnior · CRM-DF 31660</p>
+      <details class="creditos">
+        <summary>Créditos das fotos</summary>
+        <p>Fotos ilustrativas do <a href="https://unsplash.com/?utm_source=instituto_progredir&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a>, sob a Licença Unsplash: Christian Agbede, Ryan Fields, Angie Dutton, Mina Rad, Ortopediatri Çocuk Ortopedi Akademisi, Birleşim Özel Eğitim Rehabilitasyon Merkezi e National Cancer Institute. Não retratam pacientes do Instituto. Fotos do espaço e da equipe e vídeos: Instituto Progredir.</p>
+      </details>
+      <p class="rodape__copy">© <span data-ano>2026</span> Instituto Progredir</p>
+    </div>
+  </footer>
+
+  <a class="wa-fixo" data-wa="Olá! Vim pelo site e gostaria de agendar uma consulta." href="#contato">
+    <svg aria-hidden="true"><use href="#i-whats"/></svg> Agendar pelo WhatsApp
+  </a>
+
+  <dialog class="perfil" data-perfil aria-labelledby="perfil-nome">
+    <button class="perfil__fechar" type="button" data-perfil-fechar aria-label="Fechar"><svg aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    <div class="perfil__in">
+      <img class="perfil__foto" alt="" width="480" height="600" data-perfil-foto>
+      <div class="perfil__texto">
+        <h3 id="perfil-nome" data-perfil-nome></h3>
+        <p class="perfil__cargo" data-perfil-cargo></p>
+        <p class="perfil__reg" data-perfil-reg></p>
+        <ul class="lista-traco" data-perfil-itens></ul>
+        <a class="btn btn--primario" data-perfil-wa href="#contato" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-whats"/></svg> <span data-perfil-wa-txt>Agendar</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="visor" data-visor-dlg aria-label="Fotos do espaço">
+    <div class="visor__topo">
+      <p class="visor__conta" data-visor-conta></p>
+      <button class="visor__fechar" type="button" data-visor-fechar aria-label="Fechar"><svg aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    </div>
+    <div class="visor__palco" data-visor-palco></div>
+    <div class="visor__base">
+      <button class="seta seta--clara" type="button" data-visor-prev aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-esq"/></svg></button>
+      <p class="visor__legenda" data-visor-legenda></p>
+      <button class="seta seta--clara" type="button" data-visor-next aria-label="Próxima foto"><svg aria-hidden="true"><use href="#i-dir"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
